@@ -56,11 +56,11 @@ modules:
           - com.bitwarden.desktop
           - com.calibre_ebook.calibre
           - com.discordapp.Discord
-          - com.freecad.FreeCAD
+          #- com.freecad.FreeCAD
           - com.github.PintaProject.Pinta
-          - com.inkscape.Inkscape
+          #- com.inkscape.Inkscape
           - com.moonlight_stream.Moonlight
-          - com.openscad.OpenSCAD
+          #- com.openscad.OpenSCAD
           - com.rtosta.zapzap
           - com.stremio.Stremio
           - com.valvesoftware.Steam
